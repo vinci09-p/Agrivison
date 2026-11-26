@@ -1,0 +1,22 @@
+# AgriVision Backend Dependencies (Python 3.12 compatible)
+
+# Web framework for building the REST API
+fastapi>=0.115.0
+
+# ASGI server for running FastAPI
+uvicorn[standard]>=0.30.0
+
+# Deep learning framework for loading and running MobileNetV2 inference
+tensorflow>=2.16.1
+
+# Image loading and validation
+pillow>=10.3.0
+
+# Required by FastAPI for handling uploaded image files (multipart/form-data)
+python-multipart>=0.0.9
+
+# Environment variable loading from backend/.env
+python-dotenv>=1.0.1
+
+# HTTP client for calling OpenAI-compatible LLM chat completions APIs
+requests>=2.31.0
